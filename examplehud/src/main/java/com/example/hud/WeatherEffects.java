@@ -54,9 +54,9 @@ public final class WeatherEffects {
     private static int soundTimer = 0;
 
     private static final ParticleOptions[] LEAVES = {
-            new BlockParticleOption(ParticleTypes.FALLING_DUST, Blocks.ORANGE_CONCRETE_POWDER.defaultBlockState()),
-            new BlockParticleOption(ParticleTypes.FALLING_DUST, Blocks.YELLOW_CONCRETE_POWDER.defaultBlockState()),
-            new BlockParticleOption(ParticleTypes.FALLING_DUST, Blocks.RED_TERRACOTTA.defaultBlockState())
+            ParticleTypes.CHERRY_LEAVES,
+            ParticleTypes.CHERRY_LEAVES,
+            ParticleTypes.CHERRY_LEAVES
     };
 
     private WeatherEffects() {}
